@@ -1,7 +1,7 @@
 # 12 Tense
 
 > S 	= 	Subject
-> V 	= 	Verb
+> V 	= 	Verb (default is inf)
 > O 	= 	Object
 > Adj 	= 	Adjectives
 > Adv 	=	Adverb
@@ -11,6 +11,8 @@
 
 ### 1. Simple Present Tense
 	> Diễn tả 1 chân lý, 1 thói quen, lặp đi lặp lại 
+
+	> Chỉ thêm -s/-es khi chủ ngữ là số ít (He, She, It)
 
 	- Khẳng định:
 		- S + V_s/es + O
@@ -33,7 +35,6 @@
 
 	- Khẳng định:
 		- S + is/am/are + V_ing 
-			= S + is/am/are + going to + V 
 
 	- Phủ định:
 		- S + is/am/are + not + V_ing
@@ -49,13 +50,13 @@
 	> Diễn tả 1 hành động vừa mới xảy ra tức thì gần đây
 
 	- Khẳng định:
-		- S + have/has + V_d/ed/3 + O
+		- S + have/has + V₃ + O
 
 	- Phủ định:
-		- S + have/has not + V_d/ed/3 + O
+		- S + have/has not + V₃ + O
 
 	- Nghi vấn:
-		- Have/has + (not) + S + V_d/ed/3 + O
+		- Have/has + (not) + S + V₃ + O
 
 
 ### 4. Present Perfect Continouos Tense
@@ -68,7 +69,11 @@
 		- S + have/has not been + V_ing
 
 	- Nghi vấn:
-		- Have/has been + (not) + V_ing 
+		- Have/has + (not) + S + been  + V_ing
+		- Wh_ + have/has + (not) + S + been + V_ing
+
+
+---
 
 
 ## Past Tense
@@ -77,7 +82,7 @@
 	> Diễn tả 1 hành động trong quá khứ và đã kết thúc
 
 	- Khẳng định
-		- S + V_d/ed/2 + O
+		- S + V₂ + O
 		- S + was/were + N/Adj
 	
 	- Phủ định
@@ -103,3 +108,30 @@
 		- Was/were + (not) + S + V_ing
 		- Wh_ + was/were + (not) + S  + V_ing
 
+
+### 3. Past Perfect Tense
+	> Diễn tả 1 hành động xảy ra và đã kết thúc trước 1 hành động khác trong quá khứ
+
+	- Khẳng định:
+		- S + had V₃ 
+	
+	- Phủ định:
+		- S + had not V₃
+
+	- Nghi vấn:
+		- Had + (not) + S + V₃
+		- Wh_ + had + (not) + S + V₃ + O
+
+
+### 4. Past Perfect Continuous Tense
+	> Diễn tả 1 hành động xảy ra trong bao lâu đó trước hành động thứ 2 xảy ra. Sau đó 2 hành động xảy ra song song
+
+	- Khẳng định:
+		- S + had been + V_ing
+
+	- Phủ định:
+		- S + had not been + V_ing
+
+	- Nghi vấn:
+		- Had + S + been + V_ing
+		- Wh_ + had + (not) + S + been + V_ing
