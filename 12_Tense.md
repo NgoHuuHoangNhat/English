@@ -1,11 +1,16 @@
 # 12 Tense
 
 > S 	= 	Subject
+>
 > V 	= 	Verb (default is inf)
+> 
 > O 	= 	Object
+> 
 > Adj 	= 	Adjectives
+> 
 > Adv 	=	Adverb
-
+> 
+> will not 	= 	won’t
 
 ## Present
 
@@ -113,10 +118,10 @@
 	> Diễn tả 1 hành động xảy ra và đã kết thúc trước 1 hành động khác trong quá khứ
 
 	- Khẳng định:
-		- S + had V₃ 
+		- S + had + V₃ 
 	
 	- Phủ định:
-		- S + had not V₃
+		- S + had not + V₃
 
 	- Nghi vấn:
 		- Had + (not) + S + V₃
@@ -135,3 +140,63 @@
 	- Nghi vấn:
 		- Had + S + been + V_ing
 		- Wh_ + had + (not) + S + been + V_ing
+
+---
+
+## Future Tense
+
+### 1. Future Simple Tense
+	> Diễn tả 1 hành động xảy ra trong tương lai, chung chung và khách quan, có thể là dự đoán về tương lai
+
+	- Khẳng định:
+		- S + will be + N/Adj
+		- S + will + V + O
+  
+	- Phủ định:
+		- S + will not + be + N/Adj
+		- S + will not + V₃ + O
+
+	- Nghi vấn:
+		- Will + (not) + S + be + N/Adj
+		- Will + (not) + S + V
+		- Wh_ + will + (not) + S + V
+
+### 2. Future Continuous Tense
+	> Diễn tả 1 hành động sẽ đang xảy ra vào 1 thời điểm xác trong tương lai
+	> Diễn tả 1 kế hoạch, 1 dự định trong tương lai
+
+	- Khẳng định:
+		- S + will be + V_ing + O
+  
+	- Phủ định:
+		- S + will not be + V_ing + O
+
+	- Nghi vấn:
+		- Will + (not) + S + be + V_ing
+		- Wh_ + S + will + (not) + be + V_ing  
+
+### 3. Future Perfect Tense
+	> Diễn tả 1 hành động xảy ra từ trước và phải kết thúc tại 1 thời điểm trong tương lai, Bắt đầu từ khi nào không quan trọng
+
+	- Khẳng định:
+		- S + will + have + V₃
+  
+	- Phủ định:
+		- S + will not + have + V₃
+
+	- Nghi vấn:
+		-  Will + (not) + S + have + V₃
+		-  Wh_ + will + S + have + (not) + V₃
+
+### 4. Future Perfect Continuous Tense
+	> Diễn tả tại 1 thời điểm xác định trong tương lai, 1 hành động xảy ra từ trước trong bao lâu đó, và tiếp tục xảy ra.
+
+	- Khẳng định:
+		- S + will + have been + V_ing
+  
+	- Phủ định:
+		- S + will not + have been + V_ing
+
+	- Nghi vấn:
+		- Will + (not) + S + have been + V_ing
+		- Wh_ + will + (not) + S + have been + V_ing
